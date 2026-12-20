@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loom &amp; Hearth — Artisan Sourdough Bakery &amp; Café, Kilkenny</title>
+  <meta name="description" content="Independent sourdough bakery and specialty coffee house on Kieran Street, Kilkenny. Daily stone-milled loaves, laminated pastries, and morning boxes.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">LH</span>
+        <span>Loom &amp; Hearth</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">Our Craft</a></li>
+        <li><a href="#menu">Daily Bake</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#preorder">Opening Hours</a></li>
+        <li><a href="#preorder" class="btn btn-primary">Reserve Morning Box</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-bg" src="img/hero.webp" alt="Freshly baked artisan sourdough loaves on bakery shelves">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <div class="status-pill"><span class="status-dot"></span><span id="liveStatus">Baking fresh in Kilkenny from 7:30 AM</span></div>
+        <h1>Slow-fermented <em>sourdough</em> &amp; bright morning coffee.</h1>
+        <p>Stone-milled Irish grains, 36-hour cold fermentation, flaky butter pastries, and single-origin espresso served daily on Kieran Street in the heart of Kilkenny.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Explore Today's Bake</a>
+          <a href="#preorder" class="btn btn-outline">Pre-Order a Morning Box</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>36 hrs</strong><span>Cold fermentation</span></div>
+          <div><strong>100%</strong><span>Irish stone-milled flour</span></div>
+          <div><strong>7:30 AM</strong><span>First loaves out</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story">
+      <div class="container story-grid">
+        <div>
+          <span class="section-eyebrow">Our Craft</span>
+          <h2 class="section-title">Honest grain, unhurried time, and a warm hearth.</h2>
+          <p class="section-lead">Every loaf at Loom &amp; Hearth starts with organic wheat and rye milled in Tipperary, wild levain fed at dawn, and a hot stone deck that builds a blistered, caramelised crust.</p>
+          <div class="craft-list">
+            <div class="craft-item">
+              <h3>Wild Levain Culture</h3>
+              <p>Maintained daily since 2019 for a tender, open crumb and gentle tang.</p>
+            </div>
+            <div class="craft-item">
+              <h3>Cultured Irish Butter</h3>
+              <p>Hand-laminated croissants, cardamom knots, and seasonal fruit danishes.</p>
+            </div>
+            <div class="craft-item">
+              <h3>Small-Batch Espresso</h3>
+              <p>Rotating washed and honey-process coffees dialled in each morning.</p>
+            </div>
+            <div class="craft-item">
+              <h3>Zero-Waste Bakery</h3>
+              <p>Day-old country loaves become toasted sourdough crumbs and kvass.</p>
+            </div>
+          </div>
+        </div>
+        <div class="story-photos">
+          <img src="img/sourdough.webp" alt="Crusty golden sourdough boule with scored ear" loading="lazy">
+          <img src="img/coffee.webp" alt="Specialty cappuccino with latte art" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+      <div class="container">
+        <div class="menu-head">
+          <div>
+            <span class="section-eyebrow">Daily Bake</span>
+            <h2 class="section-title">Fresh from the deck &amp; pastry bench</h2>
+            <p class="section-lead">Filter by bake category to see what is on the counter today. Loaves sell out early on weekends — reserve ahead below.</p>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Menu categories">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="sourdough" role="tab" aria-selected="false">Sourdough</button>
+            <button class="filter-btn" data-filter="pastries" role="tab" aria-selected="false">Pastries</button>
+            <button class="filter-btn" data-filter="coffee" role="tab" aria-selected="false">Coffee &amp; Tea</button>
+            <button class="filter-btn" data-filter="seasonal" role="tab" aria-selected="false">Seasonal</button>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <article class="menu-card" data-cat="sourdough">
+            <div class="menu-top"><h3>Kilkenny Country Boule</h3><span class="price">&euro;5.40</span></div>
+            <p>Our signature 800g stone-milled white and wholemeal wheat sourdough with a deep mahogany crust.</p>
+            <div class="tags"><span class="tag cat-sourdough">Sourdough</span><span class="tag">Vegan</span></div>
+          </article>
+          <article class="menu-card" data-cat="sourdough">
+            <div class="menu-top"><h3>Toasted Seed &amp; Spelt Tin</h3><span class="price">&euro;5.80</span></div>
+            <p>Golden flax, pumpkin, sunflower, and sesame folded into nutty Irish spelt dough.</p>
+            <div class="tags"><span class="tag cat-sourdough">Sourdough</span><span class="tag">Vegan</span></div>
+          </article>
+          <article class="menu-card" data-cat="sourdough">
+            <div class="menu-top"><h3>Rosemary &amp; Olive Oil Focaccia</h3><span class="price">&euro;4.90</span></div>
+            <p>High-hydration tray-baked sourdough dimpled with garden rosemary and flaky crystal salt.</p>
+            <div class="tags"><span class="tag cat-sourdough">Sourdough</span><span class="tag">Vegan</span></div>
+          </article>
+          <article class="menu-card" data-cat="pastries">
+            <div class="menu-top"><h3>Cultured Butter Croissant</h3><span class="price">&euro;3.60</span></div>
+            <p>27 flaky layers rolled with west-country cultured butter and baked to a honeycomb crisp.</p>
+            <div class="tags"><span class="tag cat-pastries">Pastries</span><span class="tag">Vegetarian</span></div>
+          </article>
+          <article class="menu-card" data-cat="pastries">
+            <div class="menu-top"><h3>Brown-Butter Cinnamon Bun</h3><span class="price">&euro;4.20</span></div>
+            <p>Brioche swirl filled with Ceylon cinnamon, muscovado sugar, and vanilla bean glaze.</p>
+            <div class="tags"><span class="tag cat-pastries">Pastries</span><span class="tag">Vegetarian</span></div>
+          </article>
+          <article class="menu-card" data-cat="pastries">
+            <div class="menu-top"><h3>Almond &amp; Orange Bostock</h3><span class="price">&euro;4.50</span></div>
+            <p>Thick-cut brioche soaked in Seville orange syrup and baked under toasted almond frangipane.</p>
+            <div class="tags"><span class="tag cat-pastries">Pastries</span><span class="tag">Contains Nuts</span></div>
+          </article>
+          <article class="menu-card" data-cat="coffee">
+            <div class="menu-top"><h3>Flat White / Cappuccino</h3><span class="price">&euro;3.80</span></div>
+            <p>Double ristretto of our seasonal washed Ethiopian espresso with velvety organic milk or oat.</p>
+            <div class="tags"><span class="tag cat-coffee">Coffee &amp; Tea</span><span class="tag">Oat Available</span></div>
+          </article>
+          <article class="menu-card" data-cat="coffee">
+            <div class="menu-top"><h3>Batch Brew Filter</h3><span class="price">&euro;3.30</span></div>
+            <p>Clean, floral single-origin filter brewed fresh every hour with notes of apricot and honey.</p>
+            <div class="tags"><span class="tag cat-coffee">Coffee &amp; Tea</span><span class="tag">Vegan</span></div>
+          </article>
+          <article class="menu-card" data-cat="coffee">
+            <div class="menu-top"><h3>Spiced Chai Oat Latte</h3><span class="price">&euro;4.30</span></div>
+            <p>House-steeped black tea with crushed cardamom, ginger, clove, and raw local blossom honey.</p>
+            <div class="tags"><span class="tag cat-coffee">Coffee &amp; Tea</span><span class="tag">House Blend</span></div>
+          </article>
+          <article class="menu-card" data-cat="seasonal">
+            <div class="menu-top"><h3>Spiced Plum &amp; Thyme Danish</h3><span class="price">&euro;4.60</span></div>
+            <p>Crisp laminated pastry cradling orchard plums, lemon thyme, and whipped mascarpone cream.</p>
+            <div class="tags"><span class="tag cat-seasonal">Seasonal</span><span class="tag">Limited Daily</span></div>
+          </article>
+          <article class="menu-card" data-cat="seasonal">
+            <div class="menu-top"><h3>Roasted Walnut &amp; Fig Loaf</h3><span class="price">&euro;6.20</span></div>
+            <p>Weekend-only country sourdough studded with toasted walnuts and sweet black mission figs.</p>
+            <div class="tags"><span class="tag cat-seasonal">Seasonal</span><span class="tag">Fri–Sun</span></div>
+          </article>
+          <article class="menu-card" data-cat="seasonal">
+            <div class="menu-top"><h3>The Hearth Morning Box (For 4)</h3><span class="price">&euro;22.00</span></div>
+            <p>One Country Boule, two Butter Croissants, two Cinnamon Buns, and a jar of whipped honey butter.</p>
+            <div class="tags"><span class="tag cat-seasonal">Seasonal</span><span class="tag">Pre-Order</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="container">
+        <span class="section-eyebrow">Inside the Bakery</span>
+        <h2 class="section-title">From oven deck to morning table</h2>
+        <p class="section-lead">Click any photograph to open the full-size lightbox view (use arrow keys or Escape to navigate).</p>
+        <div class="gallery-grid" id="galleryGrid">
+          <button class="gallery-item" data-index="0" aria-label="Open photo: Artisan sourdough loaves on cooling racks">
+            <img src="img/hero.webp" alt="Artisan sourdough loaves on cooling racks" loading="lazy">
+            <span class="gallery-caption">Morning loaves on the rack</span>
+          </button>
+          <button class="gallery-item" data-index="1" aria-label="Open photo: Scored country sourdough boule">
+            <img src="img/sourdough.webp" alt="Scored country sourdough boule" loading="lazy">
+            <span class="gallery-caption">36-hour country boule</span>
+          </button>
+          <button class="gallery-item" data-index="2" aria-label="Open photo: Cast-iron baked sourdough">
+            <img src="img/dutch-oven.webp" alt="Cast-iron baked sourdough" loading="lazy">
+            <span class="gallery-caption">Blistered hearth crust</span>
+          </button>
+          <button class="gallery-item" data-index="3" aria-label="Open photo: Golden butter croissants">
+            <img src="img/croissants.webp" alt="Golden butter croissants" loading="lazy">
+            <span class="gallery-caption">Laminated butter pastries</span>
+          </button>
+          <button class="gallery-item" data-index="4" aria-label="Open photo: Warm glazed cinnamon buns">
+            <img src="img/cinnamon.webp" alt="Warm glazed cinnamon buns" loading="lazy">
+            <span class="gallery-caption">Brown-butter cinnamon buns</span>
+          </button>
+          <button class="gallery-item" data-index="5" aria-label="Open photo: Rosemary olive oil focaccia">
+            <img src="img/focaccia.webp" alt="Rosemary olive oil focaccia" loading="lazy">
+            <span class="gallery-caption">Garden rosemary focaccia</span>
+          </button>
+          <button class="gallery-item" data-index="6" aria-label="Open photo: Specialty cappuccino with latte art">
+            <img src="img/coffee.webp" alt="Specialty cappuccino with latte art" loading="lazy">
+            <span class="gallery-caption">Dialled-in espresso bar</span>
+          </button>
+          <button class="gallery-item" data-index="7" aria-label="Open photo: Cosy bakery cafe interior">
+            <img src="img/cafe.webp" alt="Cosy bakery cafe interior" loading="lazy">
+            <span class="gallery-caption">Our Kieran Street café</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="preorder" class="preorder-section">
+      <div class="container">
+        <span class="section-eyebrow">Pre-Order &amp; Visit</span>
+        <h2 class="section-title">Reserve a morning box or loaf</h2>
+        <p class="section-lead">Skip the Saturday queue — reserve loaves or a Morning Box for collection Tuesday to Sunday. Pay at the counter when you pick up.</p>
+
+        <div class="preorder-grid">
+          <div class="card-panel">
+            <form id="preorderForm" novalidate>
+              <div class="form-row">
+                <div class="field">
+                  <label for="custName">Your Name *</label>
+                  <input type="text" id="custName" name="name" placeholder="e.g. Ciara Byrne" required>
+                </div>
+                <div class="field">
+                  <label for="custEmail">Email Address *</label>
+                  <input type="email" id="custEmail" name="email" placeholder="ciara@example.ie" required>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="pickupDate">Collection Date * (Closed Mondays)</label>
+                  <input type="date" id="pickupDate" name="date" required>
+                </div>
+                <div class="field">
+                  <label for="pickupSlot">Collection Window *</label>
+                  <select id="pickupSlot" name="slot" required>
+                    <option value="">Choose a time window</option>
+                    <option value="08:00 – 09:30">08:00 – 09:30 (First Bake)</option>
+                    <option value="09:30 – 11:30">09:30 – 11:30 (Mid-Morning)</option>
+                    <option value="11:30 – 14:00">11:30 – 14:00 (Lunchtime)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="orderItem">What would you like to reserve? *</label>
+                  <select id="orderItem" name="item" required>
+                    <option value="The Hearth Morning Box (For 4) — €22">The Hearth Morning Box (For 4) — &euro;22.00</option>
+                    <option value="Pastry Tasting Box (6 pastries) — €21">Pastry Tasting Box (6 pastries) — &euro;21.00</option>
+                    <option value="Kilkenny Country Boule — €5.40">Kilkenny Country Boule — &euro;5.40</option>
+                    <option value="Toasted Seed & Spelt Tin — €5.80">Toasted Seed &amp; Spelt Tin — &euro;5.80</option>
+                    <option value="Rosemary Focaccia Tray — €14.00">Rosemary Focaccia Half-Tray — &euro;14.00</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="orderQty">Quantity *</label>
+                  <input type="number" id="orderQty" name="qty" min="1" max="8" value="1" required>
+                </div>
+              </div>
+              <div class="field">
+                <label for="orderNotes">Dietary Notes or Extra Requests</label>
+                <textarea id="orderNotes" rows="3" placeholder="e.g. Sliced boule please, or nut-free pastry swap"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width:100%">Confirm Pre-Order Reservation</button>
+              <div id="formMsg" class="form-msg" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+          <div class="card-panel">
+            <h3 style="font-family:var(--font-display);font-size:1.45rem;margin-bottom:4px">Opening Hours</h3>
+            <p style="font-size:.9rem;color:var(--espresso-soft)">Today's hours are highlighted automatically.</p>
+            <ul class="hours-list" id="hoursList">
+              <li data-day="1"><span>Monday</span><span>Closed (Starter Refresh)</span></li>
+              <li data-day="2"><span>Tuesday</span><span>07:30 – 16:00</span></li>
+              <li data-day="3"><span>Wednesday</span><span>07:30 – 16:00</span></li>
+              <li data-day="4"><span>Thursday</span><span>07:30 – 16:00</span></li>
+              <li data-day="5"><span>Friday</span><span>07:30 – 17:00</span></li>
+              <li data-day="6"><span>Saturday</span><span>08:00 – 17:00</span></li>
+              <li data-day="0"><span>Sunday</span><span>08:30 – 15:30</span></li>
+            </ul>
+            <div class="address-box">
+              <h4>Find Us in Kilkenny</h4>
+              <p>14 Kieran Street, Gardens, Kilkenny, R95 K821<br>
+              hello@loomandhearth.ie &middot; +353 (0)56 555 0148<br>
+              Dog-friendly courtyard seating &middot; Oat &amp; organic dairy</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <div class="lb-inner">
+      <button class="lb-close" id="lbClose" aria-label="Close lightbox">&times;</button>
+      <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous image">&#8249;</button>
+      <img id="lbImg" src="" alt="">
+      <button class="lb-btn lb-next" id="lbNext" aria-label="Next image">&#8250;</button>
+      <div class="lb-meta">
+        <span id="lbCaption"></span>
+        <span id="lbCounter"></span>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Loom &amp; Hearth Bakery &amp; Café</div>
+          <p style="font-size:.9rem">14 Kieran Street, Kilkenny &middot; Baked fresh daily Tuesday to Sunday.</p>
+        </div>
+        <div style="font-size:.9rem">
+          Web Design &amp; Development by <a href="https://donnareilly.site/" style="color:var(--honey);text-decoration:underline">Donna Reilly</a>
+        </div>
+      </div>
+      <div class="credits">
+        Photography hosted locally from Wikimedia Commons:
+        Artisan loaves by Drew Coffman (CC0);
+        Sourdough boule &amp; Dutch-oven loaf by Virtual-Pano (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>);
+        Croissant by Dwxn (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>);
+        Cinnamon buns by Ruth Hartnup (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>);
+        Rosemary focaccia by Jeangagnon (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>);
+        Cappuccino latte art by Frettie (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>);
+        Café interior by Daderot (CC0).
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(open));
+    });
+    navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+    // Highlight today's hours + live badge
+    const today = new Date().getDay();
+    const hoursRow = document.querySelector('#hoursList li[data-day="' + today + '"]');
+    if (hoursRow) hoursRow.classList.add('today');
+    const liveStatus = document.getElementById('liveStatus');
+    if (today === 1) {
+      liveStatus.textContent = 'Closed Mondays — Pre-orders open for Tuesday bake';
+    } else {
+      liveStatus.textContent = 'Open today on Kieran Street, Kilkenny — Fresh bake on the counter';
+    }
+
+    // Menu filtering
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const menuCards = document.querySelectorAll('.menu-card');
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        const cat = btn.dataset.filter;
+        menuCards.forEach(card => {
+          card.classList.toggle('hidden', cat !== 'all' && card.dataset.cat !== cat);
+        });
+      });
+    });
+
+    // Gallery Lightbox
+    const galleryBtns = [...document.querySelectorAll('.gallery-item')];
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbCap = document.getElementById('lbCaption');
+    const lbCount = document.getElementById('lbCounter');
+    let cur = 0;
+
+    function showSlide(i) {
+      cur = (i + galleryBtns.length) % galleryBtns.length;
+      const img = galleryBtns[cur].querySelector('img');
+      const cap = galleryBtns[cur].querySelector('.gallery-caption').textContent;
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCap.textContent = cap;
+      lbCount.textContent = (cur + 1) + ' / ' + galleryBtns.length;
+      lb.classList.add('open');
+    }
+    galleryBtns.forEach((b, idx) => b.addEventListener('click', () => showSlide(idx)));
+    document.getElementById('lbPrev').addEventListener('click', () => showSlide(cur - 1));
+    document.getElementById('lbNext').addEventListener('click', () => showSlide(cur + 1));
+    document.getElementById('lbClose').addEventListener('click', () => lb.classList.remove('open'));
+    lb.addEventListener('click', e => { if (e.target === lb) lb.classList.remove('open'); });
+    document.addEventListener('keydown', e => {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') lb.classList.remove('open');
+      if (e.key === 'ArrowRight') showSlide(cur + 1);
+      if (e.key === 'ArrowLeft') showSlide(cur - 1);
+    });
+
+    // Pre-order form validation
+    const dateInput = document.getElementById('pickupDate');
+    const tomorrow = new Date(Date.now() + 86400000);
+    if (tomorrow.getDay() === 1) tomorrow.setDate(tomorrow.getDate() + 1);
+    dateInput.min = new Date().toISOString().split('T')[0];
+    dateInput.value = tomorrow.toISOString().split('T')[0];
+
+    const form = document.getElementById('preorderForm');
+    const formMsg = document.getElementById('formMsg');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('custName').value.trim();
+      const email = document.getElementById('custEmail').value.trim();
+      const dStr = dateInput.value;
+      const slot = document.getElementById('pickupSlot').value;
+      const item = document.getElementById('orderItem').value;
+      const qty = parseInt(document.getElementById('orderQty').value, 10);
+
+      formMsg.className = 'form-msg';
+      if (name.length < 2) {
+        formMsg.classList.add('error');
+        formMsg.textContent = 'Please enter your name so we can label your bakery bag.';
+        return;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        formMsg.classList.add('error');
+        formMsg.textContent = 'Please enter a valid email address for your collection confirmation.';
+        return;
+      }
+      if (!dStr) {
+        formMsg.classList.add('error');
+        formMsg.textContent = 'Please select a collection date.';
+        return;
+      }
+      const chosen = new Date(dStr + 'T12:00:00');
+      const todayMid = new Date(); todayMid.setHours(0,0,0,0);
+      if (chosen < todayMid) {
+        formMsg.classList.add('error');
+        formMsg.textContent = 'Collection date cannot be in the past.';
+        return;
+      }
+      if (chosen.getDay() === 1) {
+        formMsg.classList.add('error');
+        formMsg.textContent = 'We are closed on Mondays to refresh our levain — please choose Tuesday to Sunday.';
+        return;
+      }
+      if (!slot) {
+        formMsg.classList.add('error');
+        formMsg.textContent = 'Please choose a collection window.';
+        return;
+      }
+      if (isNaN(qty) || qty < 1 || qty > 8) {
+        formMsg.classList.add('error');
+        formMsg.textContent = 'Quantity must be between 1 and 8.';
+        return;
+      }
+      formMsg.classList.add('success');
+      formMsg.textContent = 'Reserved for ' + name + ': ' + qty + ' × ' + item + ' on ' + dStr + ' (' + slot + '). Confirmation sent to ' + email + '.';
+      form.reset();
+      dateInput.value = tomorrow.toISOString().split('T')[0];
+    });
+  </script>
+</body>
+</html>
